@@ -1,0 +1,28 @@
+/* прямі кути для всіх елементів */
+* {
+    border-radius: 0 !important;
+}
+
+/* фон та колір тексту */
+body {
+    background-color: #1F1F21;
+    color: #FFFFFF;
+}
+
+/* стилізація картки з цитатою */
+.card {
+    background-color: #2A2A2C;
+    border: 1px solid #FFFFFF;
+}
+
+/* налаштування посилань */
+a {
+    color: #B25A59;
+    transition: 0.3s;
+}
+
+/* додавання ефекту при наведенні */
+a:hover {
+    color: #FFFFFF;
+    text-decoration: none;
+}
